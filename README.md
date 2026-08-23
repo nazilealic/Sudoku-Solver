@@ -6,10 +6,10 @@ A Java-based Sudoku application with a modern graphical interface for solving, g
 
 ## 📷 Screenshots & Application States
 
-|            Initial / Generated Board            |             Real-time Conflict Highlight             |                    Solver Result                    |
-| :---------------------------------------------: | :--------------------------------------------------: | :-------------------------------------------------: |
-| ![Generated Puzzle](src/screenshots/sudoku.png) | ![Conflict Detection](src/screenshots/same-cell.png) |     ![Solved Board](src/screenshots/solved.png)     |
-|    _Empty / Generated puzzle ready to solve_    | _Highlights conflicting entries dynamically in red_  | _Distinguishes initial numbers from solver outputs_ |
+| Initial / Generated Board | Real-time Conflict Highlight | Solver Result |
+| :---: | :---: | :---: |
+| ![Generated Puzzle](src/screenshots/sudoku.png) | ![Conflict Detection](src/screenshots/same-cell.png) | ![Solved Board](src/screenshots/solved.png) |
+| *Empty / Generated puzzle ready to solve* | *Highlights conflicting entries dynamically in red* | *Distinguishes initial numbers from solver outputs* |
 
 ---
 
@@ -46,36 +46,37 @@ A Java-based Sudoku application with a modern graphical interface for solving, g
 
 ## 📁 Project Structure
 
+```text
 Java_SudokuSolver/
 ├── src/
-│ ├── screenshots/
-│ │ ├── same-cell.png
-│ │ ├── solved.png
-│ │ └── sudoku.png
-│ ├── Main.java
-│ ├── SudokuConstants.java
-│ ├── SudokuGenerator.java
-│ ├── SudokuGUI.java
-│ ├── SudokuSolver.java
-│ └── SudokuValidator.java
+│   ├── screenshots/
+│   │   ├── same-cell.png
+│   │   ├── solved.png
+│   │   └── sudoku.png
+│   ├── Main.java
+│   ├── SudokuConstants.java
+│   ├── SudokuGenerator.java
+│   ├── SudokuGUI.java
+│   ├── SudokuSolver.java
+│   └── SudokuValidator.java
 ├── .gitignore
 └── README.md
+```
 
-| Class                 | Responsibility                                            |
-| :-------------------- | :-------------------------------------------------------- |
-| **`Main`**            | Starts the application                                    |
-| **`SudokuGUI`**       | Graphical interface, event handling, and user interaction |
-| **`SudokuSolver`**    | Core Sudoku solving algorithm (Backtracking)              |
-| **`SudokuGenerator`** | Board and puzzle generation logic                         |
-| **`SudokuValidator`** | Sudoku rule and structure validation                      |
-| **`SudokuConstants`** | Shared application constants                              |
+| Class | Responsibility |
+| --- | --- |
+| **Main** | Starts the application |
+| **SudokuGUI** | Graphical interface, event handling, and user interaction |
+| **SudokuSolver** | Core Sudoku solving algorithm (Backtracking) |
+| **SudokuGenerator** | Board and puzzle generation logic |
+| **SudokuValidator** | Sudoku rule and structure validation |
+| **SudokuConstants** | Shared application constants |
 
 ---
 
 ## 🚀 How to Run
 
 ### Requirements
-
 - Java Development Kit (JDK 17 or higher)
 
 ### Run via Command Line
@@ -83,12 +84,14 @@ Java_SudokuSolver/
 ```bash
 javac src/*.java
 java -cp src Main
-Note: The project can also be opened and run directly from any Java IDE (VS Code, IntelliJ IDEA, Eclipse).
-
-🔮 Future Improvements
-More advanced difficulty generation algorithms
-
-Support for additional Sudoku board sizes (e.g., 4x4, 16x16)
-
-Player solving statistics and historical performance tracking
 ```
+
+> **Note:** The project can also be opened and run directly from any Java IDE (VS Code, IntelliJ IDEA, Eclipse).
+
+---
+
+## 🔮 Future Improvements
+
+- More advanced difficulty generation algorithms
+- Support for additional Sudoku board sizes (e.g., 4x4, 16x16)
+- Player solving statistics and historical performance tracking
