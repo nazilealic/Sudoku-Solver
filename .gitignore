@@ -1,0 +1,13 @@
+# Class dosyaları ve derleme klasörü
+*.class
+bin/
+
+# IDE ayarları
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
